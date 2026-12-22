@@ -1,0 +1,1357 @@
+[
+  {
+    "label": "AC QR2 normal",
+    "url": "https://www.sefaznet.ac.gov.br/nfce/qrcode?p=12261111222333000181650010000000011000000012|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AC QR2 contingência",
+    "url": "https://www.sefaznet.ac.gov.br/nfce/qrcode?p=12261111222333000181650010000000019000000018|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "AC QR3 normal",
+    "url": "https://www.sefaznet.ac.gov.br/nfce/qrcode?p=12261111222333000181650010000000011000000012|3|1",
+    "valid": true
+  },
+  {
+    "label": "AC QR3 contingência Base64",
+    "url": "https://www.sefaznet.ac.gov.br/nfce/qrcode?p=12261111222333000181650010000000019000000018|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "AC HTTP impresso normalizado para HTTPS",
+    "url": "http://www.sefaznet.ac.gov.br/nfce/qrcode?p=12261111222333000181650010000000011000000012|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AC parâmetros escapados",
+    "url": "https://www.sefaznet.ac.gov.br/nfce/qrcode?p=12261111222333000181650010000000011000000012%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AC barra final normalizada",
+    "url": "https://www.sefaznet.ac.gov.br/nfce/qrcode/?p=12261111222333000181650010000000011000000012|3|1",
+    "valid": true
+  },
+  {
+    "label": "AC não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=12261111222333000181650010000000011000000012|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "AC rejeita dígito inválido",
+    "url": "https://www.sefaznet.ac.gov.br/nfce/qrcode?p=12261111222333000181650010000000011000000013|3|1",
+    "valid": false
+  },
+  {
+    "label": "AL QR2 normal",
+    "url": "https://nfce.sefaz.al.gov.br/QRCode/consultarNFCe.jsp?p=27261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AL QR2 contingência",
+    "url": "https://nfce.sefaz.al.gov.br/QRCode/consultarNFCe.jsp?p=27261111222333000181650010000000019000000010|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "AL QR3 normal",
+    "url": "https://nfce.sefaz.al.gov.br/QRCode/consultarNFCe.jsp?p=27261111222333000181650010000000011000000015|3|1",
+    "valid": true
+  },
+  {
+    "label": "AL QR3 contingência Base64",
+    "url": "https://nfce.sefaz.al.gov.br/QRCode/consultarNFCe.jsp?p=27261111222333000181650010000000019000000010|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "AL HTTP impresso normalizado para HTTPS",
+    "url": "http://nfce.sefaz.al.gov.br/QRCode/consultarNFCe.jsp?p=27261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AL parâmetros escapados",
+    "url": "https://nfce.sefaz.al.gov.br/QRCode/consultarNFCe.jsp?p=27261111222333000181650010000000011000000015%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AL barra final normalizada",
+    "url": "https://nfce.sefaz.al.gov.br/QRCode/consultarNFCe.jsp/?p=27261111222333000181650010000000011000000015|3|1",
+    "valid": true
+  },
+  {
+    "label": "AL não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=27261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "AL rejeita dígito inválido",
+    "url": "https://nfce.sefaz.al.gov.br/QRCode/consultarNFCe.jsp?p=27261111222333000181650010000000011000000016|3|1",
+    "valid": false
+  },
+  {
+    "label": "AM QR2 normal",
+    "url": "https://sistemas.sefaz.am.gov.br/nfceweb/consultarNFCe.jsp?p=13261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AM QR2 contingência",
+    "url": "https://sistemas.sefaz.am.gov.br/nfceweb/consultarNFCe.jsp?p=13261111222333000181650010000000019000000015|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "AM QR3 normal",
+    "url": "https://sistemas.sefaz.am.gov.br/nfceweb/consultarNFCe.jsp?p=13261111222333000181650010000000011000000010|3|1",
+    "valid": true
+  },
+  {
+    "label": "AM QR3 contingência Base64",
+    "url": "https://sistemas.sefaz.am.gov.br/nfceweb/consultarNFCe.jsp?p=13261111222333000181650010000000019000000015|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "AM HTTP impresso normalizado para HTTPS",
+    "url": "http://sistemas.sefaz.am.gov.br/nfceweb/consultarNFCe.jsp?p=13261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AM parâmetros escapados",
+    "url": "https://sistemas.sefaz.am.gov.br/nfceweb/consultarNFCe.jsp?p=13261111222333000181650010000000011000000010%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AM barra final normalizada",
+    "url": "https://sistemas.sefaz.am.gov.br/nfceweb/consultarNFCe.jsp/?p=13261111222333000181650010000000011000000010|3|1",
+    "valid": true
+  },
+  {
+    "label": "AM não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=13261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "AM rejeita dígito inválido",
+    "url": "https://sistemas.sefaz.am.gov.br/nfceweb/consultarNFCe.jsp?p=13261111222333000181650010000000011000000011|3|1",
+    "valid": false
+  },
+  {
+    "label": "AP QR2 normal",
+    "url": "https://www.sefaz.ap.gov.br/nfce/nfcep.php?p=16261111222333000181650010000000011000000011|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AP QR2 contingência",
+    "url": "https://www.sefaz.ap.gov.br/nfce/nfcep.php?p=16261111222333000181650010000000019000000017|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "AP QR3 normal",
+    "url": "https://www.sefaz.ap.gov.br/nfce/nfcep.php?p=16261111222333000181650010000000011000000011|3|1",
+    "valid": true
+  },
+  {
+    "label": "AP QR3 contingência Base64",
+    "url": "https://www.sefaz.ap.gov.br/nfce/nfcep.php?p=16261111222333000181650010000000019000000017|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "AP HTTP impresso normalizado para HTTPS",
+    "url": "http://www.sefaz.ap.gov.br/nfce/nfcep.php?p=16261111222333000181650010000000011000000011|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AP parâmetros escapados",
+    "url": "https://www.sefaz.ap.gov.br/nfce/nfcep.php?p=16261111222333000181650010000000011000000011%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "AP barra final normalizada",
+    "url": "https://www.sefaz.ap.gov.br/nfce/nfcep.php/?p=16261111222333000181650010000000011000000011|3|1",
+    "valid": true
+  },
+  {
+    "label": "AP não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=16261111222333000181650010000000011000000011|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "AP rejeita dígito inválido",
+    "url": "https://www.sefaz.ap.gov.br/nfce/nfcep.php?p=16261111222333000181650010000000011000000012|3|1",
+    "valid": false
+  },
+  {
+    "label": "BA QR2 normal",
+    "url": "https://nfe.sefaz.ba.gov.br/servicos/nfce/qrcode.aspx?p=29261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "BA QR2 contingência",
+    "url": "https://nfe.sefaz.ba.gov.br/servicos/nfce/qrcode.aspx?p=29261111222333000181650010000000019000000015|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "BA QR3 normal",
+    "url": "https://nfe.sefaz.ba.gov.br/servicos/nfce/qrcode.aspx?p=29261111222333000181650010000000011000000010|3|1",
+    "valid": true
+  },
+  {
+    "label": "BA QR3 contingência Base64",
+    "url": "https://nfe.sefaz.ba.gov.br/servicos/nfce/qrcode.aspx?p=29261111222333000181650010000000019000000015|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "BA HTTP impresso normalizado para HTTPS",
+    "url": "http://nfe.sefaz.ba.gov.br/servicos/nfce/qrcode.aspx?p=29261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "BA parâmetros escapados",
+    "url": "https://nfe.sefaz.ba.gov.br/servicos/nfce/qrcode.aspx?p=29261111222333000181650010000000011000000010%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "BA barra final normalizada",
+    "url": "https://nfe.sefaz.ba.gov.br/servicos/nfce/qrcode.aspx/?p=29261111222333000181650010000000011000000010|3|1",
+    "valid": true
+  },
+  {
+    "label": "BA não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=29261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "BA rejeita dígito inválido",
+    "url": "https://nfe.sefaz.ba.gov.br/servicos/nfce/qrcode.aspx?p=29261111222333000181650010000000011000000011|3|1",
+    "valid": false
+  },
+  {
+    "label": "CE QR2 normal",
+    "url": "https://nfce.sefaz.ce.gov.br/pages/ShowNFCe.html?p=23261111222333000181650010000000011000000016|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "CE QR2 contingência",
+    "url": "https://nfce.sefaz.ce.gov.br/pages/ShowNFCe.html?p=23261111222333000181650010000000019000000011|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "CE QR3 normal",
+    "url": "https://nfce.sefaz.ce.gov.br/pages/ShowNFCe.html?p=23261111222333000181650010000000011000000016|3|1",
+    "valid": true
+  },
+  {
+    "label": "CE QR3 contingência Base64",
+    "url": "https://nfce.sefaz.ce.gov.br/pages/ShowNFCe.html?p=23261111222333000181650010000000019000000011|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "CE HTTP impresso normalizado para HTTPS",
+    "url": "http://nfce.sefaz.ce.gov.br/pages/ShowNFCe.html?p=23261111222333000181650010000000011000000016|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "CE parâmetros escapados",
+    "url": "https://nfce.sefaz.ce.gov.br/pages/ShowNFCe.html?p=23261111222333000181650010000000011000000016%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "CE barra final normalizada",
+    "url": "https://nfce.sefaz.ce.gov.br/pages/ShowNFCe.html/?p=23261111222333000181650010000000011000000016|3|1",
+    "valid": true
+  },
+  {
+    "label": "CE não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=23261111222333000181650010000000011000000016|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "CE rejeita dígito inválido",
+    "url": "https://nfce.sefaz.ce.gov.br/pages/ShowNFCe.html?p=23261111222333000181650010000000011000000017|3|1",
+    "valid": false
+  },
+  {
+    "label": "DF QR2 normal",
+    "url": "https://www.fazenda.df.gov.br/nfce/qrcode?p=53261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "DF QR2 contingência",
+    "url": "https://www.fazenda.df.gov.br/nfce/qrcode?p=53261111222333000181650010000000019000000010|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "DF QR3 normal",
+    "url": "https://www.fazenda.df.gov.br/nfce/qrcode?p=53261111222333000181650010000000011000000015|3|1",
+    "valid": true
+  },
+  {
+    "label": "DF QR3 contingência Base64",
+    "url": "https://www.fazenda.df.gov.br/nfce/qrcode?p=53261111222333000181650010000000019000000010|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "DF HTTP impresso normalizado para HTTPS",
+    "url": "http://www.fazenda.df.gov.br/nfce/qrcode?p=53261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "DF parâmetros escapados",
+    "url": "https://www.fazenda.df.gov.br/nfce/qrcode?p=53261111222333000181650010000000011000000015%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "DF barra final normalizada",
+    "url": "https://www.fazenda.df.gov.br/nfce/qrcode/?p=53261111222333000181650010000000011000000015|3|1",
+    "valid": true
+  },
+  {
+    "label": "DF não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=53261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "DF rejeita dígito inválido",
+    "url": "https://www.fazenda.df.gov.br/nfce/qrcode?p=53261111222333000181650010000000011000000016|3|1",
+    "valid": false
+  },
+  {
+    "label": "ES QR2 normal",
+    "url": "https://app.sefaz.es.gov.br/ConsultaNFCe/qrcode.aspx?p=32261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "ES QR2 contingência",
+    "url": "https://app.sefaz.es.gov.br/ConsultaNFCe/qrcode.aspx?p=32261111222333000181650010000000019000000010|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "ES QR3 normal",
+    "url": "https://app.sefaz.es.gov.br/ConsultaNFCe/qrcode.aspx?p=32261111222333000181650010000000011000000015|3|1",
+    "valid": true
+  },
+  {
+    "label": "ES QR3 contingência Base64",
+    "url": "https://app.sefaz.es.gov.br/ConsultaNFCe/qrcode.aspx?p=32261111222333000181650010000000019000000010|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "ES HTTP impresso normalizado para HTTPS",
+    "url": "http://app.sefaz.es.gov.br/ConsultaNFCe/qrcode.aspx?p=32261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "ES parâmetros escapados",
+    "url": "https://app.sefaz.es.gov.br/ConsultaNFCe/qrcode.aspx?p=32261111222333000181650010000000011000000015%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "ES barra final normalizada",
+    "url": "https://app.sefaz.es.gov.br/ConsultaNFCe/qrcode.aspx/?p=32261111222333000181650010000000011000000015|3|1",
+    "valid": true
+  },
+  {
+    "label": "ES não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=32261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "ES rejeita dígito inválido",
+    "url": "https://app.sefaz.es.gov.br/ConsultaNFCe/qrcode.aspx?p=32261111222333000181650010000000011000000016|3|1",
+    "valid": false
+  },
+  {
+    "label": "GO QR2 normal",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "GO QR2 contingência",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000019000000013|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "GO QR3 normal",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|3|1",
+    "valid": true
+  },
+  {
+    "label": "GO QR3 contingência Base64",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000019000000013|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "GO HTTP impresso normalizado para HTTPS",
+    "url": "http://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "GO parâmetros escapados",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "GO barra final normalizada",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe/?p=52261111222333000181650010000000011000000018|3|1",
+    "valid": true
+  },
+  {
+    "label": "GO não aceita endereço de SP",
+    "url": "https://www.nfce.fazenda.sp.gov.br/qrcode?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "GO rejeita dígito inválido",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000019|3|1",
+    "valid": false
+  },
+  {
+    "label": "MA QR2 normal",
+    "url": "https://www.nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp?p=21261111222333000181650010000000011000000011|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MA QR2 contingência",
+    "url": "https://www.nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp?p=21261111222333000181650010000000019000000017|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "MA QR3 normal",
+    "url": "https://www.nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp?p=21261111222333000181650010000000011000000011|3|1",
+    "valid": true
+  },
+  {
+    "label": "MA QR3 contingência Base64",
+    "url": "https://www.nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp?p=21261111222333000181650010000000019000000017|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "MA HTTP impresso normalizado para HTTPS",
+    "url": "http://www.nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp?p=21261111222333000181650010000000011000000011|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MA parâmetros escapados",
+    "url": "https://www.nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp?p=21261111222333000181650010000000011000000011%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MA barra final normalizada",
+    "url": "https://www.nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp/?p=21261111222333000181650010000000011000000011|3|1",
+    "valid": true
+  },
+  {
+    "label": "MA não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=21261111222333000181650010000000011000000011|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "MA rejeita dígito inválido",
+    "url": "https://www.nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp?p=21261111222333000181650010000000011000000012|3|1",
+    "valid": false
+  },
+  {
+    "label": "MG QR2 normal",
+    "url": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MG QR2 contingência",
+    "url": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261111222333000181650010000000019000000013|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "MG QR3 normal",
+    "url": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261111222333000181650010000000011000000018|3|1",
+    "valid": true
+  },
+  {
+    "label": "MG QR3 contingência Base64",
+    "url": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261111222333000181650010000000019000000013|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "MG HTTP impresso normalizado para HTTPS",
+    "url": "http://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MG parâmetros escapados",
+    "url": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261111222333000181650010000000011000000018%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MG barra final normalizada",
+    "url": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml/?p=31261111222333000181650010000000011000000018|3|1",
+    "valid": true
+  },
+  {
+    "label": "MG não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=31261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "MG rejeita dígito inválido",
+    "url": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261111222333000181650010000000011000000019|3|1",
+    "valid": false
+  },
+  {
+    "label": "MS QR2 normal",
+    "url": "https://www.dfe.ms.gov.br/nfce/qrcode?p=50261111222333000181650010000000011000000013|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MS QR2 contingência",
+    "url": "https://www.dfe.ms.gov.br/nfce/qrcode?p=50261111222333000181650010000000019000000019|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "MS QR3 normal",
+    "url": "https://www.dfe.ms.gov.br/nfce/qrcode?p=50261111222333000181650010000000011000000013|3|1",
+    "valid": true
+  },
+  {
+    "label": "MS QR3 contingência Base64",
+    "url": "https://www.dfe.ms.gov.br/nfce/qrcode?p=50261111222333000181650010000000019000000019|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "MS HTTP impresso normalizado para HTTPS",
+    "url": "http://www.dfe.ms.gov.br/nfce/qrcode?p=50261111222333000181650010000000011000000013|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MS parâmetros escapados",
+    "url": "https://www.dfe.ms.gov.br/nfce/qrcode?p=50261111222333000181650010000000011000000013%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MS barra final normalizada",
+    "url": "https://www.dfe.ms.gov.br/nfce/qrcode/?p=50261111222333000181650010000000011000000013|3|1",
+    "valid": true
+  },
+  {
+    "label": "MS não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=50261111222333000181650010000000011000000013|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "MS rejeita dígito inválido",
+    "url": "https://www.dfe.ms.gov.br/nfce/qrcode?p=50261111222333000181650010000000011000000014|3|1",
+    "valid": false
+  },
+  {
+    "label": "MT QR2 normal",
+    "url": "https://www.sefaz.mt.gov.br/nfce/consultanfce?p=51261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MT QR2 contingência",
+    "url": "https://www.sefaz.mt.gov.br/nfce/consultanfce?p=51261111222333000181650010000000019000000016|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "MT QR3 normal",
+    "url": "https://www.sefaz.mt.gov.br/nfce/consultanfce?p=51261111222333000181650010000000011000000010|3|1",
+    "valid": true
+  },
+  {
+    "label": "MT QR3 contingência Base64",
+    "url": "https://www.sefaz.mt.gov.br/nfce/consultanfce?p=51261111222333000181650010000000019000000016|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "MT HTTP impresso normalizado para HTTPS",
+    "url": "http://www.sefaz.mt.gov.br/nfce/consultanfce?p=51261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MT parâmetros escapados",
+    "url": "https://www.sefaz.mt.gov.br/nfce/consultanfce?p=51261111222333000181650010000000011000000010%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "MT barra final normalizada",
+    "url": "https://www.sefaz.mt.gov.br/nfce/consultanfce/?p=51261111222333000181650010000000011000000010|3|1",
+    "valid": true
+  },
+  {
+    "label": "MT não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=51261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "MT rejeita dígito inválido",
+    "url": "https://www.sefaz.mt.gov.br/nfce/consultanfce?p=51261111222333000181650010000000011000000011|3|1",
+    "valid": false
+  },
+  {
+    "label": "PA QR2 normal",
+    "url": "https://appnfc.sefa.pa.gov.br/portal/view/consultas/nfce/nfceForm.seam?p=15261111222333000181650010000000011000000014|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PA QR2 contingência",
+    "url": "https://appnfc.sefa.pa.gov.br/portal/view/consultas/nfce/nfceForm.seam?p=15261111222333000181650010000000019000000010|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "PA QR3 normal",
+    "url": "https://appnfc.sefa.pa.gov.br/portal/view/consultas/nfce/nfceForm.seam?p=15261111222333000181650010000000011000000014|3|1",
+    "valid": true
+  },
+  {
+    "label": "PA QR3 contingência Base64",
+    "url": "https://appnfc.sefa.pa.gov.br/portal/view/consultas/nfce/nfceForm.seam?p=15261111222333000181650010000000019000000010|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "PA HTTP impresso normalizado para HTTPS",
+    "url": "http://appnfc.sefa.pa.gov.br/portal/view/consultas/nfce/nfceForm.seam?p=15261111222333000181650010000000011000000014|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PA parâmetros escapados",
+    "url": "https://appnfc.sefa.pa.gov.br/portal/view/consultas/nfce/nfceForm.seam?p=15261111222333000181650010000000011000000014%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PA barra final normalizada",
+    "url": "https://appnfc.sefa.pa.gov.br/portal/view/consultas/nfce/nfceForm.seam/?p=15261111222333000181650010000000011000000014|3|1",
+    "valid": true
+  },
+  {
+    "label": "PA não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=15261111222333000181650010000000011000000014|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "PA rejeita dígito inválido",
+    "url": "https://appnfc.sefa.pa.gov.br/portal/view/consultas/nfce/nfceForm.seam?p=15261111222333000181650010000000011000000015|3|1",
+    "valid": false
+  },
+  {
+    "label": "PB QR2 normal",
+    "url": "https://www.sefaz.pb.gov.br/nfce?p=25261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PB QR2 contingência",
+    "url": "https://www.sefaz.pb.gov.br/nfce?p=25261111222333000181650010000000019000000016|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "PB QR3 normal",
+    "url": "https://www.sefaz.pb.gov.br/nfce?p=25261111222333000181650010000000011000000010|3|1",
+    "valid": true
+  },
+  {
+    "label": "PB QR3 contingência Base64",
+    "url": "https://www.sefaz.pb.gov.br/nfce?p=25261111222333000181650010000000019000000016|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "PB HTTP impresso normalizado para HTTPS",
+    "url": "http://www.sefaz.pb.gov.br/nfce?p=25261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PB parâmetros escapados",
+    "url": "https://www.sefaz.pb.gov.br/nfce?p=25261111222333000181650010000000011000000010%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PB barra final normalizada",
+    "url": "https://www.sefaz.pb.gov.br/nfce/?p=25261111222333000181650010000000011000000010|3|1",
+    "valid": true
+  },
+  {
+    "label": "PB não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=25261111222333000181650010000000011000000010|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "PB rejeita dígito inválido",
+    "url": "https://www.sefaz.pb.gov.br/nfce?p=25261111222333000181650010000000011000000011|3|1",
+    "valid": false
+  },
+  {
+    "label": "PE QR2 normal",
+    "url": "https://nfce.sefaz.pe.gov.br/nfce/consulta?p=26261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PE QR2 contingência",
+    "url": "https://nfce.sefaz.pe.gov.br/nfce/consulta?p=26261111222333000181650010000000019000000013|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "PE QR3 normal",
+    "url": "https://nfce.sefaz.pe.gov.br/nfce/consulta?p=26261111222333000181650010000000011000000018|3|1",
+    "valid": true
+  },
+  {
+    "label": "PE QR3 contingência Base64",
+    "url": "https://nfce.sefaz.pe.gov.br/nfce/consulta?p=26261111222333000181650010000000019000000013|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "PE HTTP impresso normalizado para HTTPS",
+    "url": "http://nfce.sefaz.pe.gov.br/nfce/consulta?p=26261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PE parâmetros escapados",
+    "url": "https://nfce.sefaz.pe.gov.br/nfce/consulta?p=26261111222333000181650010000000011000000018%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PE barra final normalizada",
+    "url": "https://nfce.sefaz.pe.gov.br/nfce/consulta/?p=26261111222333000181650010000000011000000018|3|1",
+    "valid": true
+  },
+  {
+    "label": "PE não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=26261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "PE rejeita dígito inválido",
+    "url": "https://nfce.sefaz.pe.gov.br/nfce/consulta?p=26261111222333000181650010000000011000000019|3|1",
+    "valid": false
+  },
+  {
+    "label": "PI QR2 normal",
+    "url": "https://www.sefaz.pi.gov.br/nfce/qrcode?p=22261111222333000181650010000000011000000019|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PI QR2 contingência",
+    "url": "https://www.sefaz.pi.gov.br/nfce/qrcode?p=22261111222333000181650010000000019000000014|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "PI QR3 normal",
+    "url": "https://www.sefaz.pi.gov.br/nfce/qrcode?p=22261111222333000181650010000000011000000019|3|1",
+    "valid": true
+  },
+  {
+    "label": "PI QR3 contingência Base64",
+    "url": "https://www.sefaz.pi.gov.br/nfce/qrcode?p=22261111222333000181650010000000019000000014|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "PI HTTP impresso normalizado para HTTPS",
+    "url": "http://www.sefaz.pi.gov.br/nfce/qrcode?p=22261111222333000181650010000000011000000019|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PI parâmetros escapados",
+    "url": "https://www.sefaz.pi.gov.br/nfce/qrcode?p=22261111222333000181650010000000011000000019%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PI barra final normalizada",
+    "url": "https://www.sefaz.pi.gov.br/nfce/qrcode/?p=22261111222333000181650010000000011000000019|3|1",
+    "valid": true
+  },
+  {
+    "label": "PI não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=22261111222333000181650010000000011000000019|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "PI rejeita dígito inválido",
+    "url": "https://www.sefaz.pi.gov.br/nfce/qrcode?p=22261111222333000181650010000000011000000010|3|1",
+    "valid": false
+  },
+  {
+    "label": "PR QR2 normal",
+    "url": "https://www.fazenda.pr.gov.br/nfce/qrcode?p=41261111222333000181650010000000011000000014|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PR QR2 contingência",
+    "url": "https://www.fazenda.pr.gov.br/nfce/qrcode?p=41261111222333000181650010000000019000000010|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "PR QR3 normal",
+    "url": "https://www.fazenda.pr.gov.br/nfce/qrcode?p=41261111222333000181650010000000011000000014|3|1",
+    "valid": true
+  },
+  {
+    "label": "PR QR3 contingência Base64",
+    "url": "https://www.fazenda.pr.gov.br/nfce/qrcode?p=41261111222333000181650010000000019000000010|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "PR HTTP impresso normalizado para HTTPS",
+    "url": "http://www.fazenda.pr.gov.br/nfce/qrcode?p=41261111222333000181650010000000011000000014|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PR parâmetros escapados",
+    "url": "https://www.fazenda.pr.gov.br/nfce/qrcode?p=41261111222333000181650010000000011000000014%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "PR barra final normalizada",
+    "url": "https://www.fazenda.pr.gov.br/nfce/qrcode/?p=41261111222333000181650010000000011000000014|3|1",
+    "valid": true
+  },
+  {
+    "label": "PR não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=41261111222333000181650010000000011000000014|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "PR rejeita dígito inválido",
+    "url": "https://www.fazenda.pr.gov.br/nfce/qrcode?p=41261111222333000181650010000000011000000015|3|1",
+    "valid": false
+  },
+  {
+    "label": "RJ QR2 normal",
+    "url": "https://consultadfe.fazenda.rj.gov.br/consultaNFCe/QRCode?p=33261111222333000181650010000000011000000012|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RJ QR2 contingência",
+    "url": "https://consultadfe.fazenda.rj.gov.br/consultaNFCe/QRCode?p=33261111222333000181650010000000019000000018|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "RJ QR3 normal",
+    "url": "https://consultadfe.fazenda.rj.gov.br/consultaNFCe/QRCode?p=33261111222333000181650010000000011000000012|3|1",
+    "valid": true
+  },
+  {
+    "label": "RJ QR3 contingência Base64",
+    "url": "https://consultadfe.fazenda.rj.gov.br/consultaNFCe/QRCode?p=33261111222333000181650010000000019000000018|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "RJ HTTP impresso normalizado para HTTPS",
+    "url": "http://consultadfe.fazenda.rj.gov.br/consultaNFCe/QRCode?p=33261111222333000181650010000000011000000012|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RJ parâmetros escapados",
+    "url": "https://consultadfe.fazenda.rj.gov.br/consultaNFCe/QRCode?p=33261111222333000181650010000000011000000012%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RJ barra final normalizada",
+    "url": "https://consultadfe.fazenda.rj.gov.br/consultaNFCe/QRCode/?p=33261111222333000181650010000000011000000012|3|1",
+    "valid": true
+  },
+  {
+    "label": "RJ não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=33261111222333000181650010000000011000000012|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "RJ rejeita dígito inválido",
+    "url": "https://consultadfe.fazenda.rj.gov.br/consultaNFCe/QRCode?p=33261111222333000181650010000000011000000013|3|1",
+    "valid": false
+  },
+  {
+    "label": "RN QR2 normal",
+    "url": "https://nfce.set.rn.gov.br/consultarNFCe.aspx?p=24261111222333000181650010000000011000000013|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RN QR2 contingência",
+    "url": "https://nfce.set.rn.gov.br/consultarNFCe.aspx?p=24261111222333000181650010000000019000000019|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "RN QR3 normal",
+    "url": "https://nfce.set.rn.gov.br/consultarNFCe.aspx?p=24261111222333000181650010000000011000000013|3|1",
+    "valid": true
+  },
+  {
+    "label": "RN QR3 contingência Base64",
+    "url": "https://nfce.set.rn.gov.br/consultarNFCe.aspx?p=24261111222333000181650010000000019000000019|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "RN HTTP impresso normalizado para HTTPS",
+    "url": "http://nfce.set.rn.gov.br/consultarNFCe.aspx?p=24261111222333000181650010000000011000000013|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RN parâmetros escapados",
+    "url": "https://nfce.set.rn.gov.br/consultarNFCe.aspx?p=24261111222333000181650010000000011000000013%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RN barra final normalizada",
+    "url": "https://nfce.set.rn.gov.br/consultarNFCe.aspx/?p=24261111222333000181650010000000011000000013|3|1",
+    "valid": true
+  },
+  {
+    "label": "RN não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=24261111222333000181650010000000011000000013|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "RN rejeita dígito inválido",
+    "url": "https://nfce.set.rn.gov.br/consultarNFCe.aspx?p=24261111222333000181650010000000011000000014|3|1",
+    "valid": false
+  },
+  {
+    "label": "RO QR2 normal",
+    "url": "https://www.nfce.sefin.ro.gov.br/consultanfce/consulta.jsp?p=11261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RO QR2 contingência",
+    "url": "https://www.nfce.sefin.ro.gov.br/consultanfce/consulta.jsp?p=11261111222333000181650010000000019000000010|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "RO QR3 normal",
+    "url": "https://www.nfce.sefin.ro.gov.br/consultanfce/consulta.jsp?p=11261111222333000181650010000000011000000015|3|1",
+    "valid": true
+  },
+  {
+    "label": "RO QR3 contingência Base64",
+    "url": "https://www.nfce.sefin.ro.gov.br/consultanfce/consulta.jsp?p=11261111222333000181650010000000019000000010|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "RO HTTP impresso normalizado para HTTPS",
+    "url": "http://www.nfce.sefin.ro.gov.br/consultanfce/consulta.jsp?p=11261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RO parâmetros escapados",
+    "url": "https://www.nfce.sefin.ro.gov.br/consultanfce/consulta.jsp?p=11261111222333000181650010000000011000000015%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RO barra final normalizada",
+    "url": "https://www.nfce.sefin.ro.gov.br/consultanfce/consulta.jsp/?p=11261111222333000181650010000000011000000015|3|1",
+    "valid": true
+  },
+  {
+    "label": "RO não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=11261111222333000181650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "RO rejeita dígito inválido",
+    "url": "https://www.nfce.sefin.ro.gov.br/consultanfce/consulta.jsp?p=11261111222333000181650010000000011000000016|3|1",
+    "valid": false
+  },
+  {
+    "label": "RR QR2 normal",
+    "url": "https://www.sefaz.rr.gov.br/servlet/qrcode?p=14261111222333000181650010000000011000000017|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RR QR2 contingência",
+    "url": "https://www.sefaz.rr.gov.br/servlet/qrcode?p=14261111222333000181650010000000019000000012|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "RR QR3 normal",
+    "url": "https://www.sefaz.rr.gov.br/servlet/qrcode?p=14261111222333000181650010000000011000000017|3|1",
+    "valid": true
+  },
+  {
+    "label": "RR QR3 contingência Base64",
+    "url": "https://www.sefaz.rr.gov.br/servlet/qrcode?p=14261111222333000181650010000000019000000012|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "RR HTTP impresso normalizado para HTTPS",
+    "url": "http://www.sefaz.rr.gov.br/servlet/qrcode?p=14261111222333000181650010000000011000000017|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RR parâmetros escapados",
+    "url": "https://www.sefaz.rr.gov.br/servlet/qrcode?p=14261111222333000181650010000000011000000017%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RR barra final normalizada",
+    "url": "https://www.sefaz.rr.gov.br/servlet/qrcode/?p=14261111222333000181650010000000011000000017|3|1",
+    "valid": true
+  },
+  {
+    "label": "RR não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=14261111222333000181650010000000011000000017|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "RR rejeita dígito inválido",
+    "url": "https://www.sefaz.rr.gov.br/servlet/qrcode?p=14261111222333000181650010000000011000000018|3|1",
+    "valid": false
+  },
+  {
+    "label": "RS QR2 normal",
+    "url": "https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=43261111222333000181650010000000011000000019|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RS QR2 contingência",
+    "url": "https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=43261111222333000181650010000000019000000014|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "RS QR3 normal",
+    "url": "https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=43261111222333000181650010000000011000000019|3|1",
+    "valid": true
+  },
+  {
+    "label": "RS QR3 contingência Base64",
+    "url": "https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=43261111222333000181650010000000019000000014|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "RS HTTP impresso normalizado para HTTPS",
+    "url": "http://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=43261111222333000181650010000000011000000019|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RS parâmetros escapados",
+    "url": "https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=43261111222333000181650010000000011000000019%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "RS barra final normalizada",
+    "url": "https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx/?p=43261111222333000181650010000000011000000019|3|1",
+    "valid": true
+  },
+  {
+    "label": "RS não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=43261111222333000181650010000000011000000019|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "RS rejeita dígito inválido",
+    "url": "https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=43261111222333000181650010000000011000000010|3|1",
+    "valid": false
+  },
+  {
+    "label": "SC QR2 normal",
+    "url": "https://sat.sef.sc.gov.br/nfce/consulta?p=42261111222333000181650010000000011000000011|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "SC QR2 contingência",
+    "url": "https://sat.sef.sc.gov.br/nfce/consulta?p=42261111222333000181650010000000019000000017|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "SC QR3 normal",
+    "url": "https://sat.sef.sc.gov.br/nfce/consulta?p=42261111222333000181650010000000011000000011|3|1",
+    "valid": true
+  },
+  {
+    "label": "SC QR3 contingência Base64",
+    "url": "https://sat.sef.sc.gov.br/nfce/consulta?p=42261111222333000181650010000000019000000017|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "SC HTTP impresso normalizado para HTTPS",
+    "url": "http://sat.sef.sc.gov.br/nfce/consulta?p=42261111222333000181650010000000011000000011|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "SC parâmetros escapados",
+    "url": "https://sat.sef.sc.gov.br/nfce/consulta?p=42261111222333000181650010000000011000000011%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "SC barra final normalizada",
+    "url": "https://sat.sef.sc.gov.br/nfce/consulta/?p=42261111222333000181650010000000011000000011|3|1",
+    "valid": true
+  },
+  {
+    "label": "SC não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=42261111222333000181650010000000011000000011|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "SC rejeita dígito inválido",
+    "url": "https://sat.sef.sc.gov.br/nfce/consulta?p=42261111222333000181650010000000011000000012|3|1",
+    "valid": false
+  },
+  {
+    "label": "SE QR2 normal",
+    "url": "https://www.nfce.se.gov.br/nfce/qrcode?p=28261111222333000181650010000000011000000012|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "SE QR2 contingência",
+    "url": "https://www.nfce.se.gov.br/nfce/qrcode?p=28261111222333000181650010000000019000000018|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "SE QR3 normal",
+    "url": "https://www.nfce.se.gov.br/nfce/qrcode?p=28261111222333000181650010000000011000000012|3|1",
+    "valid": true
+  },
+  {
+    "label": "SE QR3 contingência Base64",
+    "url": "https://www.nfce.se.gov.br/nfce/qrcode?p=28261111222333000181650010000000019000000018|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "SE HTTP impresso normalizado para HTTPS",
+    "url": "http://www.nfce.se.gov.br/nfce/qrcode?p=28261111222333000181650010000000011000000012|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "SE parâmetros escapados",
+    "url": "https://www.nfce.se.gov.br/nfce/qrcode?p=28261111222333000181650010000000011000000012%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "SE barra final normalizada",
+    "url": "https://www.nfce.se.gov.br/nfce/qrcode/?p=28261111222333000181650010000000011000000012|3|1",
+    "valid": true
+  },
+  {
+    "label": "SE não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=28261111222333000181650010000000011000000012|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "SE rejeita dígito inválido",
+    "url": "https://www.nfce.se.gov.br/nfce/qrcode?p=28261111222333000181650010000000011000000013|3|1",
+    "valid": false
+  },
+  {
+    "label": "SP QR2 normal",
+    "url": "https://www.nfce.fazenda.sp.gov.br/qrcode?p=35261111222333000181650010000000011000000017|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "SP QR2 contingência",
+    "url": "https://www.nfce.fazenda.sp.gov.br/qrcode?p=35261111222333000181650010000000019000000012|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "SP QR3 normal",
+    "url": "https://www.nfce.fazenda.sp.gov.br/qrcode?p=35261111222333000181650010000000011000000017|3|1",
+    "valid": true
+  },
+  {
+    "label": "SP QR3 contingência Base64",
+    "url": "https://www.nfce.fazenda.sp.gov.br/qrcode?p=35261111222333000181650010000000019000000012|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "SP HTTP impresso normalizado para HTTPS",
+    "url": "http://www.nfce.fazenda.sp.gov.br/qrcode?p=35261111222333000181650010000000011000000017|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "SP parâmetros escapados",
+    "url": "https://www.nfce.fazenda.sp.gov.br/qrcode?p=35261111222333000181650010000000011000000017%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "SP barra final normalizada",
+    "url": "https://www.nfce.fazenda.sp.gov.br/qrcode/?p=35261111222333000181650010000000011000000017|3|1",
+    "valid": true
+  },
+  {
+    "label": "SP não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=35261111222333000181650010000000011000000017|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "SP rejeita dígito inválido",
+    "url": "https://www.nfce.fazenda.sp.gov.br/qrcode?p=35261111222333000181650010000000011000000018|3|1",
+    "valid": false
+  },
+  {
+    "label": "SP endereço alternativo oficial",
+    "url": "https://www.nfce.fazenda.sp.gov.br/NFCeConsultaPublica/Paginas/ConsultaQRCode.aspx?p=35261111222333000181650010000000011000000017|3|1",
+    "valid": true
+  },
+  {
+    "label": "TO QR2 normal",
+    "url": "https://www.sefaz.to.gov.br/nfce/qrcode?p=17261111222333000181650010000000011000000019|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "TO QR2 contingência",
+    "url": "https://www.sefaz.to.gov.br/nfce/qrcode?p=17261111222333000181650010000000019000000014|2|1|14|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|123456|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "valid": true
+  },
+  {
+    "label": "TO QR3 normal",
+    "url": "https://www.sefaz.to.gov.br/nfce/qrcode?p=17261111222333000181650010000000011000000019|3|1",
+    "valid": true
+  },
+  {
+    "label": "TO QR3 contingência Base64",
+    "url": "https://www.sefaz.to.gov.br/nfce/qrcode?p=17261111222333000181650010000000019000000014|3|1|14|10.98|2|12345678901|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/w==",
+    "valid": true
+  },
+  {
+    "label": "TO HTTP impresso normalizado para HTTPS",
+    "url": "http://www.sefaz.to.gov.br/nfce/qrcode?p=17261111222333000181650010000000011000000019|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "TO parâmetros escapados",
+    "url": "https://www.sefaz.to.gov.br/nfce/qrcode?p=17261111222333000181650010000000011000000019%7C2%7C1%7C1%7CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": true
+  },
+  {
+    "label": "TO barra final normalizada",
+    "url": "https://www.sefaz.to.gov.br/nfce/qrcode/?p=17261111222333000181650010000000011000000019|3|1",
+    "valid": true
+  },
+  {
+    "label": "TO não aceita endereço de GO",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=17261111222333000181650010000000011000000019|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "TO rejeita dígito inválido",
+    "url": "https://www.sefaz.to.gov.br/nfce/qrcode?p=17261111222333000181650010000000011000000010|3|1",
+    "valid": false
+  },
+  {
+    "label": "domínio falso",
+    "url": "https://nfeweb.sefaz.go.gov.br.evil.invalid/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "domínio local",
+    "url": "https://127.0.0.1/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "porta diferente",
+    "url": "https://nfeweb.sefaz.go.gov.br:444/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "credencial na URL",
+    "url": "https://user:pass@nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "fragmento",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA#x",
+    "valid": false
+  },
+  {
+    "label": "query extra",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&url=http://localhost",
+    "valid": false
+  },
+  {
+    "label": "query duplicada",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&p=x",
+    "valid": false
+  },
+  {
+    "label": "ambiente de teste",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|2|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "versão desconhecida",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|4|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "modelo 55",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181550010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "UF desconhecida",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=99261111222333000181650010000000011000000014|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "CNPJ inválido",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261100000000000000650010000000011000000015|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "CSC zero",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|0|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "CSC longo",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1234567|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "hash ausente",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|",
+    "valid": false
+  },
+  {
+    "label": "hash não hexadecimal",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ",
+    "valid": false
+  },
+  {
+    "label": "escape inválido",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|%zz",
+    "valid": false
+  },
+  {
+    "label": "espaço na URL",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA x",
+    "valid": false
+  },
+  {
+    "label": "controle na URL",
+    "url": "https:\n//nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "tamanho excedido",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "protocolo impróprio",
+    "url": "ftp://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "caminho desconhecido",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/admin?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "homologação no host",
+    "url": "https://homolog.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|2|1|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  },
+  {
+    "label": "QR3 normal com campos extras",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000011000000018|3|1|1",
+    "valid": false
+  },
+  {
+    "label": "QR3 contingência sem assinatura",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000019000000013|3|1|14|10.98|2|12345678901|",
+    "valid": false
+  },
+  {
+    "label": "QR3 Base64 quebrado",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000019000000013|3|1|14|10.98|2|12345678901|ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ!",
+    "valid": false
+  },
+  {
+    "label": "QR2 contingência dia inválido",
+    "url": "https://nfeweb.sefaz.go.gov.br/nfeweb/sites/nfce/danfeNFCe?p=52261111222333000181650010000000019000000013|2|1|32|10.98|ABABABABABABABABABABABABABABABABABABABABABABABABABABABAB|1|AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "valid": false
+  }
+]

@@ -29,7 +29,7 @@ public class PrecoObservado {
     @Column(name = "id_usuario", nullable = false)
     private Long idUsuario;
 
-    @Column(nullable = false, precision = 12, scale = 2)
+    @Column(nullable = false, precision = 21, scale = 10)
     private BigDecimal valor;
 
     @Column(nullable = false)

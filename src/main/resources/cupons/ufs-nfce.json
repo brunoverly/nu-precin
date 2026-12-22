@@ -1,0 +1,432 @@
+{
+  "versao": 1,
+  "verificadoEm": "2026-11-15",
+  "escopo": "NFC-e modelo 65; reconhecimento e roteamento nacional, homologação real por UF ainda necessária",
+  "fontes": [
+    {
+      "title": "Manual nacional DANFE NFC-e / QR versões 2 e 3",
+      "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=k%2FIuuaW4YiY%3D"
+    },
+    {
+      "title": "Tabela mantida pelo projeto NFePHP (endereços de produção)",
+      "url": "https://github.com/nfephp-org/sped-nfe/blob/master/storage/wsnfe_4.00_mod65.xml",
+      "blob": "e29f71e79f7795b67bcf88e909d728c3213a0006"
+    },
+    {
+      "title": "SEFAZ/SP: dois endereços públicos QR",
+      "url": "https://portal.fazenda.sp.gov.br/servicos/nfce/Paginas/WebServices.aspx"
+    },
+    {
+      "title": "SEFAZ/MG: QR Code atual",
+      "url": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "title": "SEF/SC: QR de produção",
+      "url": "https://www.sef.sc.gov.br/api-portal/Documento/ver/1398"
+    },
+    {
+      "title": "SEFAZ/AM: QR de produção",
+      "url": "https://portalnfce.sefaz.am.gov.br/desenvolvedor/documentacao-tecnica/"
+    },
+    {
+      "title": "SEFAZ/AP: endereço de produção",
+      "url": "https://sefaz.portal.ap.gov.br/detalhe?id=9"
+    },
+    {
+      "title": "SEFAZ/BA: configuração do emissor",
+      "url": "https://www.sefaz.ba.gov.br/docs/inspetoria-eletronica/icms/nfce_configuracao_programa_emissor.pdf"
+    },
+    {
+      "title": "SEFAZ/PE: URL QR versão 2",
+      "url": "https://www.sefaz.pe.gov.br/Servicos/Nota-Fiscal-de-Consumidor-Eletronica/Paginas/Avisos-NFC-e.aspx"
+    },
+    {
+      "title": "SEFAZ/MS: endereço QR",
+      "url": "https://www.sefaz.ms.gov.br/documentos-fiscais-eletronicos/nfc-e/"
+    },
+    {
+      "title": "SEFA/PR: consulta pública",
+      "url": "https://sped.fazenda.pr.gov.br/NFCe/Pagina/Web-Services-NFC-e"
+    },
+    {
+      "title": "SEEC/DF: QR versões 2 e 3",
+      "url": "https://www.receita.fazenda.df.gov.br/aplicacoes/CartaServicos/servico.cfm?codCategoriaServico=96&codServico=781&codSubCategoria=218&codTipoPessoa=7"
+    },
+    {
+      "title": "SEFAZ/RJ: QR de produção",
+      "url": "https://portal.fazenda.rj.gov.br/dfe/wp-content/uploads/sites/17/2023/01/DF-e_NFC-e.pdf"
+    }
+  ],
+  "estados": [
+    {
+      "uf": "AC",
+      "codigo": "12",
+      "nome": "Acre",
+      "zona": "America/Rio_Branco",
+      "origens": [
+        {
+          "host": "www.sefaznet.ac.gov.br",
+          "path": "/nfce/qrcode"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "AL",
+      "codigo": "27",
+      "nome": "Alagoas",
+      "zona": "America/Maceio",
+      "origens": [
+        {
+          "host": "nfce.sefaz.al.gov.br",
+          "path": "/QRCode/consultarNFCe.jsp"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "AM",
+      "codigo": "13",
+      "nome": "Amazonas",
+      "zona": "America/Manaus",
+      "origens": [
+        {
+          "host": "sistemas.sefaz.am.gov.br",
+          "path": "/nfceweb/consultarNFCe.jsp"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "AP",
+      "codigo": "16",
+      "nome": "Amapá",
+      "zona": "America/Belem",
+      "origens": [
+        {
+          "host": "www.sefaz.ap.gov.br",
+          "path": "/nfce/nfcep.php"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "BA",
+      "codigo": "29",
+      "nome": "Bahia",
+      "zona": "America/Bahia",
+      "origens": [
+        {
+          "host": "nfe.sefaz.ba.gov.br",
+          "path": "/servicos/nfce/qrcode.aspx"
+        }
+      ],
+      "redirecionamentos": [
+        {
+          "host": "nfe.sefaz.ba.gov.br",
+          "path": "/servicos/nfce/Modulos/Geral/NFCEC_consulta_chave_acesso.aspx"
+        }
+      ]
+    },
+    {
+      "uf": "CE",
+      "codigo": "23",
+      "nome": "Ceará",
+      "zona": "America/Fortaleza",
+      "origens": [
+        {
+          "host": "nfce.sefaz.ce.gov.br",
+          "path": "/pages/ShowNFCe.html"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "DF",
+      "codigo": "53",
+      "nome": "Distrito Federal",
+      "zona": "America/Sao_Paulo",
+      "origens": [
+        {
+          "host": "www.fazenda.df.gov.br",
+          "path": "/nfce/qrcode"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "ES",
+      "codigo": "32",
+      "nome": "Espírito Santo",
+      "zona": "America/Sao_Paulo",
+      "origens": [
+        {
+          "host": "app.sefaz.es.gov.br",
+          "path": "/ConsultaNFCe/qrcode.aspx"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "GO",
+      "codigo": "52",
+      "nome": "Goiás",
+      "zona": "America/Sao_Paulo",
+      "origens": [
+        {
+          "host": "nfeweb.sefaz.go.gov.br",
+          "path": "/nfeweb/sites/nfce/danfeNFCe"
+        }
+      ],
+      "redirecionamentos": [
+        {
+          "host": "nfeweb.sefaz.go.gov.br",
+          "path": "/nfeweb/sites/nfce/render/danfeNFCe"
+        }
+      ]
+    },
+    {
+      "uf": "MA",
+      "codigo": "21",
+      "nome": "Maranhão",
+      "zona": "America/Fortaleza",
+      "origens": [
+        {
+          "host": "www.nfce.sefaz.ma.gov.br",
+          "path": "/portal/consultarNFCe.jsp"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "MG",
+      "codigo": "31",
+      "nome": "Minas Gerais",
+      "zona": "America/Sao_Paulo",
+      "origens": [
+        {
+          "host": "portalsped.fazenda.mg.gov.br",
+          "path": "/portalnfce/sistema/qrcode.xhtml"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "MS",
+      "codigo": "50",
+      "nome": "Mato Grosso do Sul",
+      "zona": "America/Campo_Grande",
+      "origens": [
+        {
+          "host": "www.dfe.ms.gov.br",
+          "path": "/nfce/qrcode"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "MT",
+      "codigo": "51",
+      "nome": "Mato Grosso",
+      "zona": "America/Cuiaba",
+      "origens": [
+        {
+          "host": "www.sefaz.mt.gov.br",
+          "path": "/nfce/consultanfce"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "PA",
+      "codigo": "15",
+      "nome": "Pará",
+      "zona": "America/Belem",
+      "origens": [
+        {
+          "host": "appnfc.sefa.pa.gov.br",
+          "path": "/portal/view/consultas/nfce/nfceForm.seam"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "PB",
+      "codigo": "25",
+      "nome": "Paraíba",
+      "zona": "America/Fortaleza",
+      "origens": [
+        {
+          "host": "www.sefaz.pb.gov.br",
+          "path": "/nfce"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "PE",
+      "codigo": "26",
+      "nome": "Pernambuco",
+      "zona": "America/Recife",
+      "origens": [
+        {
+          "host": "nfce.sefaz.pe.gov.br",
+          "path": "/nfce/consulta"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "PI",
+      "codigo": "22",
+      "nome": "Piauí",
+      "zona": "America/Fortaleza",
+      "origens": [
+        {
+          "host": "www.sefaz.pi.gov.br",
+          "path": "/nfce/qrcode"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "PR",
+      "codigo": "41",
+      "nome": "Paraná",
+      "zona": "America/Sao_Paulo",
+      "origens": [
+        {
+          "host": "www.fazenda.pr.gov.br",
+          "path": "/nfce/qrcode"
+        }
+      ],
+      "redirecionamentos": [
+        {
+          "host": "www.dfeportal.fazenda.pr.gov.br",
+          "path": "/dfe-portal/rest/servico/consultaNFCe"
+        }
+      ]
+    },
+    {
+      "uf": "RJ",
+      "codigo": "33",
+      "nome": "Rio de Janeiro",
+      "zona": "America/Sao_Paulo",
+      "origens": [
+        {
+          "host": "consultadfe.fazenda.rj.gov.br",
+          "path": "/consultaNFCe/QRCode"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "RN",
+      "codigo": "24",
+      "nome": "Rio Grande do Norte",
+      "zona": "America/Fortaleza",
+      "origens": [
+        {
+          "host": "nfce.set.rn.gov.br",
+          "path": "/consultarNFCe.aspx"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "RO",
+      "codigo": "11",
+      "nome": "Rondônia",
+      "zona": "America/Porto_Velho",
+      "origens": [
+        {
+          "host": "www.nfce.sefin.ro.gov.br",
+          "path": "/consultanfce/consulta.jsp"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "RR",
+      "codigo": "14",
+      "nome": "Roraima",
+      "zona": "America/Boa_Vista",
+      "origens": [
+        {
+          "host": "www.sefaz.rr.gov.br",
+          "path": "/servlet/qrcode"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "RS",
+      "codigo": "43",
+      "nome": "Rio Grande do Sul",
+      "zona": "America/Sao_Paulo",
+      "origens": [
+        {
+          "host": "www.sefaz.rs.gov.br",
+          "path": "/NFCE/NFCE-COM.aspx"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "SC",
+      "codigo": "42",
+      "nome": "Santa Catarina",
+      "zona": "America/Sao_Paulo",
+      "origens": [
+        {
+          "host": "sat.sef.sc.gov.br",
+          "path": "/nfce/consulta"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "SE",
+      "codigo": "28",
+      "nome": "Sergipe",
+      "zona": "America/Maceio",
+      "origens": [
+        {
+          "host": "www.nfce.se.gov.br",
+          "path": "/nfce/qrcode"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "SP",
+      "codigo": "35",
+      "nome": "São Paulo",
+      "zona": "America/Sao_Paulo",
+      "origens": [
+        {
+          "host": "www.nfce.fazenda.sp.gov.br",
+          "path": "/qrcode"
+        },
+        {
+          "host": "www.nfce.fazenda.sp.gov.br",
+          "path": "/NFCeConsultaPublica/Paginas/ConsultaQRCode.aspx"
+        }
+      ],
+      "redirecionamentos": []
+    },
+    {
+      "uf": "TO",
+      "codigo": "17",
+      "nome": "Tocantins",
+      "zona": "America/Araguaina",
+      "origens": [
+        {
+          "host": "www.sefaz.to.gov.br",
+          "path": "/nfce/qrcode"
+        }
+      ],
+      "redirecionamentos": []
+    }
+  ]
+}
