@@ -1,6 +1,7 @@
 package br.com.anima.nuPrecin.estabelecimento;
 
 import br.com.anima.nuPrecin.endereco.Endereco;
+import br.com.anima.nuPrecin.endereco.LocalidadeFiltro;
 import br.com.anima.nuPrecin.endereco.EnderecoRepository;
 import br.com.anima.nuPrecin.endereco.EnderecoGeocodingService;
 import br.com.anima.nuPrecin.endereco.dto.EnderecoRequestDto;
@@ -82,10 +83,17 @@ public class EstabelecimentoService {
 
     @Transactional(readOnly = true)
     public Page<EstabelecimentoResponseDto> findAll(Pageable pageable, String nome, String tipo, Long idUsuario) {
+        return findAll(pageable,nome,tipo,idUsuario,null);
+    }
+
+    @Transactional(readOnly = true)
+    public Page<EstabelecimentoResponseDto> findAll(Pageable pageable, String nome, String tipo,
+            Long idUsuario, LocalidadeFiltro local) {
         Specification<Estabelecimento> specification = EstabelecimentoSpecification.temNome(nome)
                 .and(EstabelecimentoSpecification.temTipo(tipo))
                 .and(EstabelecimentoSpecification.temUsuario(idUsuario))
-                .and(EstabelecimentoSpecification.ativo());
+                .and(EstabelecimentoSpecification.ativo())
+                .and(EstabelecimentoSpecification.localidade(local));
 
         Page<Estabelecimento> estabelecimentos = estabelecimentoRepository.findAll(specification, pageable);
         return estabelecimentos.map(estabelecimentoMapper::toResponse);

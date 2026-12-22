@@ -53,4 +53,14 @@ public interface PrecoObservadoRepository extends Repository<PrecoObservado, Lon
             countQuery = "SELECT COUNT(*) " + FILTROS_ATUAIS, nativeQuery = true)
     Page<PrecoObservado> listarAtuais(Long idProduto, Long idEstabelecimento, Long idUsuario,
                                      String modo, Instant limite, Instant agora, Pageable pageable);
+    String FILTRO_LOCALIDADE = """
+            AND EXISTS (SELECT 1 FROM enderecos a WHERE a.id = loja.id_endereco
+              AND upper(btrim(a.estado))=:uf AND np_cidade_chave(a.cidade)=:cidade)
+            """;
+
+    @Query(value = "SELECT p.* " + FILTROS_ATUAIS + FILTRO_LOCALIDADE
+            + " ORDER BY p.observado_em DESC, p.id DESC",
+            countQuery = "SELECT COUNT(*) " + FILTROS_ATUAIS + FILTRO_LOCALIDADE, nativeQuery = true)
+    Page<PrecoObservado> listarAtuaisPorLocalidade(Long idProduto, Long idEstabelecimento, Long idUsuario,
+            String modo, Instant limite, Instant agora, String uf, String cidade, Pageable pageable);
 }

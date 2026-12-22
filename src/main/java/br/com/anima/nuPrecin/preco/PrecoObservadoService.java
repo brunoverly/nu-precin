@@ -1,6 +1,7 @@
 package br.com.anima.nuPrecin.preco;
 
 import br.com.anima.nuPrecin.estabelecimento.EstabelecimentoRepository;
+import br.com.anima.nuPrecin.endereco.LocalidadeFiltro;
 import br.com.anima.nuPrecin.preco.dto.PrecoObservadoRequestDto;
 import br.com.anima.nuPrecin.preco.dto.PrecoObservadoResponseDto;
 import br.com.anima.nuPrecin.produto.ProdutoRepository;
@@ -81,6 +82,12 @@ public class PrecoObservadoService {
     @Transactional(readOnly = true)
     public Page<PrecoObservadoResponseDto> listar(Long idProduto, Long idEstabelecimento, Long idUsuario,
                                                  String origem, int page, int size, boolean atuais) {
+        return listar(idProduto,idEstabelecimento,idUsuario,origem,page,size,atuais,null);
+    }
+
+    @Transactional(readOnly = true)
+    public Page<PrecoObservadoResponseDto> listar(Long idProduto, Long idEstabelecimento, Long idUsuario,
+            String origem, int page, int size, boolean atuais, LocalidadeFiltro local) {
         validarId(idProduto);
         validarId(idEstabelecimento);
         validarId(idUsuario);
@@ -94,8 +101,11 @@ public class PrecoObservadoService {
         var pagina = PageRequest.of(page, size);
         if (atuais) {
             Instant agora = Instant.now();
-            return respostas(precos.listarAtuais(idProduto, idEstabelecimento, idUsuario,
-                    origem == null ? "MANUAL" : origem, agora.minus(7, ChronoUnit.DAYS), agora, pagina));
+            String modo=origem==null?"MANUAL":origem;
+            Instant limite=agora.minus(7,ChronoUnit.DAYS);
+            return respostas(local==null ? precos.listarAtuais(idProduto,idEstabelecimento,idUsuario,modo,limite,agora,pagina)
+                    : precos.listarAtuaisPorLocalidade(idProduto,idEstabelecimento,idUsuario,modo,limite,agora,
+                    local.uf(),local.cidade(),pagina));
         }
         return respostas(precos.listarObservacoes(idProduto, idEstabelecimento, idUsuario, origem, pagina));
     }

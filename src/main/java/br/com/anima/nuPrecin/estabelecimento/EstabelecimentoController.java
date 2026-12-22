@@ -1,5 +1,7 @@
 package br.com.anima.nuPrecin.estabelecimento;
 
+import br.com.anima.nuPrecin.endereco.LocalidadeFiltro;
+
 import br.com.anima.nuPrecin.estabelecimento.dto.EstabelecimentoRequestDto;
 import br.com.anima.nuPrecin.estabelecimento.dto.EstabelecimentoResponseDto;
 import br.com.anima.nuPrecin.estabelecimento.dto.EstabelecimentoProximoResponseDto;
@@ -64,13 +66,17 @@ public class EstabelecimentoController {
     }
 
     @GetMapping
-    @Operation(summary = "Listar estabelecimentos", description = "Lista estabelecimentos ativos com paginação e filtros opcionais por nome, tipo e usuário criador. Cada item inclui endereco completo e idEndereco para compatibilidade.")
+    @Operation(summary = "Listar estabelecimentos", description = "Lista estabelecimentos ativos com paginação e filtros opcionais por nome, tipo, usuário criador e par UF/cidade. Cada item inclui endereco completo e idEndereco para compatibilidade.")
     public Page<EstabelecimentoResponseDto> findAll(
             @ParameterObject @PageableDefault(size = 20, sort = "nome") Pageable pageable,
             @RequestParam(required = false) String nome,
             @RequestParam(required = false) String tipo,
-            @RequestParam(required = false) Long idUsuario) {
-        return estabelecimentoService.findAll(pageable, nome, tipo, idUsuario);
+            @RequestParam(required = false) Long idUsuario,
+            @RequestParam(required = false) String uf,
+            @RequestParam(required = false) String cidade) {
+        var local=LocalidadeFiltro.of(uf,cidade);
+        return local==null ? estabelecimentoService.findAll(pageable, nome, tipo, idUsuario)
+            : estabelecimentoService.findAll(pageable,nome,tipo,idUsuario,local);
     }
 
     @PutMapping("/{id}")

@@ -1,5 +1,7 @@
 package br.com.anima.nuPrecin.preco;
 
+import br.com.anima.nuPrecin.endereco.LocalidadeFiltro;
+
 import br.com.anima.nuPrecin.preco.dto.PrecoObservadoRequestDto;
 import br.com.anima.nuPrecin.preco.dto.PrecoObservadoResponseDto;
 import io.swagger.v3.oas.annotations.Operation;
@@ -68,8 +70,12 @@ public class PrecoObservadoController {
             @Parameter(schema = @Schema(allowableValues = {"MANUAL", "CUPOM", "REFERENCIA"}))
             @RequestParam(required = false) String origem,
             @RequestParam(defaultValue = "0") int page,
-            @RequestParam(defaultValue = "20") int size) {
-        return service.listar(idProduto, idEstabelecimento, idUsuario, origem, page, size, true);
+            @RequestParam(defaultValue = "20") int size,
+            @RequestParam(required = false) String uf,
+            @RequestParam(required = false) String cidade) {
+        var local=LocalidadeFiltro.of(uf,cidade);
+        return local==null ? service.listar(idProduto,idEstabelecimento,idUsuario,origem,page,size,true)
+                : service.listar(idProduto,idEstabelecimento,idUsuario,origem,page,size,true,local);
     }
 
     @GetMapping("/produtos/{idProduto}/historico-precos")
