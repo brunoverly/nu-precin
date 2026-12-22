@@ -1,0 +1,169 @@
+{
+  "competencia": "2026-12",
+  "filiais": 509065,
+  "empresas_raizes": 479732,
+  "sem_razao_social": 0,
+  "por_uf": {
+    "AC": 2575,
+    "AL": 8354,
+    "AM": 13056,
+    "AP": 2439,
+    "BA": 49003,
+    "CE": 31237,
+    "DF": 5131,
+    "ES": 9478,
+    "GO": 21353,
+    "MA": 17461,
+    "MG": 48191,
+    "MS": 6446,
+    "MT": 10473,
+    "PA": 19785,
+    "PB": 12033,
+    "PE": 16643,
+    "PI": 12832,
+    "PR": 27685,
+    "RJ": 29208,
+    "RN": 8587,
+    "RO": 3343,
+    "RR": 1616,
+    "RS": 32020,
+    "SC": 16060,
+    "SE": 5022,
+    "SP": 93334,
+    "TO": 5700
+  },
+  "por_cnae": {
+    "4711301": 6157,
+    "4711302": 52496,
+    "4712100": 450412
+  },
+  "arquivos": [
+    {
+      "arquivo": "Empresas0.zip",
+      "sha256": "be573c3d4fc9a559cf214920498403d4552b22eebfb7afb836eb9285871456a5",
+      "linhas": 31022734,
+      "aceitas": 236396
+    },
+    {
+      "arquivo": "Empresas1.zip",
+      "sha256": "900be35d8a4980347cf73559640910d2255cb5b9f7994b0852f4ca0324a51b01",
+      "linhas": 4494860,
+      "aceitas": 24801
+    },
+    {
+      "arquivo": "Empresas2.zip",
+      "sha256": "5e16417a7153295998798aa97629389a5c35fefca279a4b3d37fc49386289dcd",
+      "linhas": 4494860,
+      "aceitas": 27015
+    },
+    {
+      "arquivo": "Empresas3.zip",
+      "sha256": "2db0cc04837a4c8055748185a4f2af0634a1ae14dff92f2d327ef46efae3c616",
+      "linhas": 4494860,
+      "aceitas": 29026
+    },
+    {
+      "arquivo": "Empresas4.zip",
+      "sha256": "8e02d431e24e64aab2168a906fd96a691f3cdd8102cda38a37565c97ea44747f",
+      "linhas": 4494860,
+      "aceitas": 23975
+    },
+    {
+      "arquivo": "Empresas5.zip",
+      "sha256": "d93e0c254970f5abd8015bb0c759f3592ba2ece87e44786a06615bab51790754",
+      "linhas": 4494860,
+      "aceitas": 26420
+    },
+    {
+      "arquivo": "Empresas6.zip",
+      "sha256": "728534d05a8af337078d391c9d1813a4e4bfb17b00ffb417e4ceb614423bcd6d",
+      "linhas": 4494860,
+      "aceitas": 25826
+    },
+    {
+      "arquivo": "Empresas7.zip",
+      "sha256": "6b89fc59974fc886fbf6f3dc8818fdc9b388566af3914b5c5508e623a17dbbb8",
+      "linhas": 4494860,
+      "aceitas": 28732
+    },
+    {
+      "arquivo": "Empresas8.zip",
+      "sha256": "73820e8c4e7315fbe81652b8e61b3d6203abb6cb91b7e52c11f6bf46dee401d4",
+      "linhas": 4494860,
+      "aceitas": 29998
+    },
+    {
+      "arquivo": "Empresas9.zip",
+      "sha256": "c877aeac6dc3b0d4b4633abc777a3fe9744dce1f3fe020b09d09f34300ae1fbf",
+      "linhas": 4494860,
+      "aceitas": 27543
+    },
+    {
+      "arquivo": "Estabelecimentos0.zip",
+      "sha256": "665a300fc7a747dc44cedf8081ad5453e50698b3743ceb284d6d97463efccbc3",
+      "linhas": 32010931,
+      "aceitas": 222065
+    },
+    {
+      "arquivo": "Estabelecimentos1.zip",
+      "sha256": "1fe1f3991a319e81ba7fbe0f01931b5b3d1956737391d9aae85ba3193fb3fd2b",
+      "linhas": 4753435,
+      "aceitas": 27289
+    },
+    {
+      "arquivo": "Estabelecimentos2.zip",
+      "sha256": "10c4b0534950d08c9484ea96d4baf0c83b7f3f9cdf6c88adbaa61f820077b931",
+      "linhas": 4753435,
+      "aceitas": 33129
+    },
+    {
+      "arquivo": "Estabelecimentos3.zip",
+      "sha256": "4762164af7890738611ae3b711c50e604d6e688f6cae10422a48dbd909cdf4a1",
+      "linhas": 4753435,
+      "aceitas": 34717
+    },
+    {
+      "arquivo": "Estabelecimentos4.zip",
+      "sha256": "263ed94fbeeaa62086506e89bea427bcc109bc43ceeaca3914d5a53b995b17ad",
+      "linhas": 4753435,
+      "aceitas": 29227
+    },
+    {
+      "arquivo": "Estabelecimentos5.zip",
+      "sha256": "a12cc34b92b79876381287baeaf333b35b64b2d8ad7501d58f21426b9a3b9c19",
+      "linhas": 4753435,
+      "aceitas": 33821
+    },
+    {
+      "arquivo": "Estabelecimentos6.zip",
+      "sha256": "12a4cef77d089a38f441298327a5f6996fc04ae33ac4085183f07177a0acf0e1",
+      "linhas": 4753435,
+      "aceitas": 32574
+    },
+    {
+      "arquivo": "Estabelecimentos7.zip",
+      "sha256": "52551e2b72d05486ed79bcb08a22e057ddc6b0cc5433048fe8748fd3c28d6f9b",
+      "linhas": 4753435,
+      "aceitas": 30382
+    },
+    {
+      "arquivo": "Estabelecimentos8.zip",
+      "sha256": "d59c11606c0b8a49d33388d93a2f2f610444dbdb248cd481543ae21e1d1b9a94",
+      "linhas": 4753435,
+      "aceitas": 36219
+    },
+    {
+      "arquivo": "Estabelecimentos9.zip",
+      "sha256": "f58ff7fa4107b9108b2383ab5d7044c8dd389320e9ab9c89c274cd559401559d",
+      "linhas": 4753435,
+      "aceitas": 29642
+    },
+    {
+      "arquivo": "Municipios.zip",
+      "sha256": "0bef8f6f89322ac717a7d588f42be0219783194da192759563e88067d684f952",
+      "linhas": 5572,
+      "aceitas": 5572
+    }
+  ],
+  "integridade_sqlite": "ok"
+}

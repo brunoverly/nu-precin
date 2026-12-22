@@ -1,4 +1,7 @@
 -- Depende do Patch 29b / V27. Nenhuma foto, coordenada ou telefone inventado.
+CREATE OR REPLACE FUNCTION pg_temp.np_endereco_norm(text) RETURNS text LANGUAGE sql IMMUTABLE AS $norm$
+    SELECT regexp_replace(regexp_replace(btrim(regexp_replace(translate(upper(coalesce($1,'')), 'ÁÀÂÃÄÉÈÊËÍÌÎÏÓÒÔÕÖÚÙÛÜÇáàâãäéèêëíìîïóòôõöúùûüç', 'AAAAAEEEEIIIIOOOOOUUUUCAAAAAEEEEIIIIOOOOOUUUUC'), '[^A-Z0-9]+', ' ', 'g')), '^AV ', 'AVENIDA '), '^R ', 'RUA ')
+$norm$;
 LOCK TABLE estabelecimentos, enderecos, catalogo_oficial_evidencias IN SHARE ROW EXCLUSIVE MODE;
 DO $nacional$
 DECLARE
@@ -16,7 +19,8 @@ BEGIN
             IF (r->>'decisao'='VINCULAR' AND filial_id<>(r->>'id_vincular')::bigint)
                 OR NOT EXISTS (SELECT 1 FROM estabelecimentos e JOIN enderecos a ON a.id=e.id_endereco
                 WHERE e.id=filial_id AND e.ativo AND upper(a.estado)=r->>'uf'
-                AND upper(a.cidade)=upper(r->>'cidade') AND replace(coalesce(a.cep,''),'-','')=r->>'cep'
+                AND pg_temp.np_endereco_norm(a.cidade)=pg_temp.np_endereco_norm(r->>'cidade')
+                AND pg_temp.np_endereco_norm(a.logradouro)=pg_temp.np_endereco_norm(r->>'logradouro') AND replace(coalesce(a.cep,''),'-','')=r->>'cep'
                 AND upper(btrim(a.numero))=upper(btrim(r->>'numero'))) THEN
                 RAISE EXCEPTION 'CNPJ existente em registro divergente: %',r->>'cnpj';
             END IF;
@@ -26,10 +30,9 @@ BEGIN
             SELECT e.id_endereco,e.cnpj,a.cep INTO endereco_id,old_cnpj,old_cep
             FROM estabelecimentos e JOIN enderecos a ON a.id=e.id_endereco
             WHERE e.id=filial_id AND e.ativo AND upper(a.estado)=r->>'uf'
-              AND upper(btrim(a.cidade))=upper(btrim(r->>'cidade'))
+              AND pg_temp.np_endereco_norm(a.cidade)=pg_temp.np_endereco_norm(r->>'cidade')
               AND upper(btrim(a.numero))=upper(btrim(r->>'numero'))
-              AND regexp_replace(upper(btrim(a.logradouro)), '[. ]+', ' ', 'g')=
-                  regexp_replace(upper(btrim(r->>'logradouro')), '[. ]+', ' ', 'g') FOR UPDATE OF e,a;
+              AND pg_temp.np_endereco_norm(a.logradouro)=pg_temp.np_endereco_norm(r->>'logradouro') FOR UPDATE OF e,a;
             IF NOT FOUND OR old_cnpj IS NOT NULL OR (nullif(btrim(old_cep),'') IS NOT NULL AND replace(old_cep,'-','')<>r->>'cep') THEN
                 RAISE EXCEPTION 'Identidade/endereço divergente para ID %; não alterado',filial_id;
             END IF;
@@ -39,11 +42,10 @@ BEGIN
         ELSE
             -- Guardas conservadoras: endereço/CEP+número existente requer revisão.
             IF EXISTS (SELECT 1 FROM estabelecimentos e JOIN enderecos a ON a.id=e.id_endereco
-                WHERE upper(a.estado)=r->>'uf' AND upper(btrim(a.cidade))=upper(btrim(r->>'cidade'))
+                WHERE upper(a.estado)=r->>'uf' AND pg_temp.np_endereco_norm(a.cidade)=pg_temp.np_endereco_norm(r->>'cidade')
                 AND upper(btrim(a.numero))=upper(btrim(r->>'numero'))
                 AND (replace(coalesce(a.cep,''),'-','')=r->>'cep' OR
-                    regexp_replace(upper(btrim(a.logradouro)), '[. ]+', ' ', 'g')=
-                    regexp_replace(upper(btrim(r->>'logradouro')), '[. ]+', ' ', 'g'))) THEN
+                    pg_temp.np_endereco_norm(a.logradouro)=pg_temp.np_endereco_norm(r->>'logradouro'))) THEN
                 RAISE EXCEPTION 'Possível filial duplicada no endereço do CNPJ %',r->>'cnpj';
             END IF;
             INSERT INTO enderecos(logradouro,numero,bairro,cidade,estado,cep,latitude,longitude)
