@@ -14,5 +14,7 @@ public record EstabelecimentoProximoResponseDto(
         Long idUsuario,
         EnderecoResponseDto endereco,
         @Schema(description = "Distância geográfica em linha reta, em quilômetros; não representa trajeto por ruas", example = "1.25")
-        double distanciaKm
+        double distanciaKm,
+        @Schema(description = "CNPJ verificado da filial; nulo enquanto não verificado")
+        String cnpj
 ) {}

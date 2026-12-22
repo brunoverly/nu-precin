@@ -12,6 +12,7 @@ import java.util.List;
 @Mapper(componentModel = "spring")
 public interface EstabelecimentoMapper {
 
+    @Mapping(target = "cnpj", ignore = true)
     @Mapping(target = "usuario", ignore = true)
     @Mapping(target = "endereco", ignore = true)
     Estabelecimento toEntity(EstabelecimentoRequestDto dto);
@@ -20,6 +21,7 @@ public interface EstabelecimentoMapper {
     @Mapping(target = "idUsuario", source = "usuario.id")
     EstabelecimentoResponseDto toResponse(Estabelecimento entity);
 
+    @Mapping(target = "cnpj", source = "estabelecimento.cnpj")
     @Mapping(target = "idEndereco", source = "estabelecimento.endereco.id")
     @Mapping(target = "idUsuario", source = "estabelecimento.usuario.id")
     EstabelecimentoProximoResponseDto toProximoResponse(Estabelecimento estabelecimento, double distanciaKm);
@@ -27,6 +29,7 @@ public interface EstabelecimentoMapper {
     List<EstabelecimentoResponseDto> toResponseList(List<Estabelecimento> entities);
 
 
+    @Mapping(target = "cnpj", ignore = true)
     @Mapping(target = "usuario", ignore = true)
     @Mapping(target = "endereco", ignore = true)
     @Mapping(target = "foto", ignore = true)

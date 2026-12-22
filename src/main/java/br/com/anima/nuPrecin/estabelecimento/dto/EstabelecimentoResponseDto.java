@@ -14,6 +14,8 @@ public record EstabelecimentoResponseDto(
         Long idEndereco,
         Long idUsuario,
         @Schema(description = "Endereço completo do estabelecimento")
-        EnderecoResponseDto endereco
+        EnderecoResponseDto endereco,
+        @Schema(description = "CNPJ verificado da filial; nulo enquanto não verificado")
+        String cnpj
 ) {
 }

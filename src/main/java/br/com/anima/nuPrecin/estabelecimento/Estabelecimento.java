@@ -27,6 +27,8 @@ public class Estabelecimento {
     private EstabelecimentoTipo tipo;
     private String foto;
     private String telefone;
+    @Column(length = 14)
+    private String cnpj;
     private boolean ativo;
 
     @OneToOne(fetch = FetchType.LAZY, cascade = CascadeType.ALL)
