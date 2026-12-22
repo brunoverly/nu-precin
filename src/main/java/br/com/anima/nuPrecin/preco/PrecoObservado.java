@@ -51,6 +51,12 @@ public class PrecoObservado {
     private LocalDateTime fimVigencia;
     private boolean enquantoDurarEstoque;
 
+    @Column(precision = 19, scale = 6)
+    private BigDecimal quantidade;
+
+    @Column(length = 20)
+    private String unidade;
+
     PrecoObservado(Long idProduto, Long idEstabelecimento, Long idUsuario, BigDecimal valor,
                    Instant observadoEm, Instant registradoEm) {
         this.idProduto = idProduto;

@@ -87,17 +87,15 @@ public class PrecoObservadoService {
         if (page < 0 || size < 1 || size > 100) {
             throw new IllegalArgumentException("Informe page >= 0 e size entre 1 e 100.");
         }
-        if (origem != null && !Set.of("MANUAL", "PROMOCAO").contains(origem)) {
-            throw new IllegalArgumentException("Origem inválida. Use MANUAL ou PROMOCAO.");
+        if (origem != null && !(atuais ? Set.of("MANUAL", "CUPOM", "REFERENCIA") :
+                Set.of("MANUAL", "PROMOCAO", "CUPOM")).contains(origem)) {
+            throw new IllegalArgumentException("Origem inválida para esta consulta.");
         }
         var pagina = PageRequest.of(page, size);
         if (atuais) {
-            if (origem != null && !"MANUAL".equals(origem)) {
-                throw new IllegalArgumentException("Preços atuais aceitam somente origem MANUAL.");
-            }
             Instant agora = Instant.now();
             return respostas(precos.listarAtuais(idProduto, idEstabelecimento, idUsuario,
-                    agora.minus(7, ChronoUnit.DAYS), agora, pagina));
+                    origem == null ? "MANUAL" : origem, agora.minus(7, ChronoUnit.DAYS), agora, pagina));
         }
         return respostas(precos.listarObservacoes(idProduto, idEstabelecimento, idUsuario, origem, pagina));
     }
@@ -121,6 +119,6 @@ public class PrecoObservadoService {
         return new PrecoObservadoResponseDto(preco.getId(), preco.getIdProduto(), preco.getIdEstabelecimento(),
                 preco.getIdUsuario(), preco.getValor(), preco.getObservadoEm(), preco.getRegistradoEm(), preco.getOrigem(),
                 preco.getIdPromocao(), preco.getPrecoOriginal(), preco.getInicioVigencia(), preco.getFimVigencia(),
-                preco.isEnquantoDurarEstoque(), autor);
+                preco.isEnquantoDurarEstoque(), autor, preco.getQuantidade(), preco.getUnidade());
     }
 }

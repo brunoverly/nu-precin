@@ -265,7 +265,7 @@ class PrecoObservadoTest {
         mvc.perform(get("/v1/precos/atuais").with(user(leitor)).param("origem", "PROMOCAO"))
                 .andExpect(status().isBadRequest());
         mvc.perform(get("/v1/precos").with(user(leitor)).param("origem", "CUPOM"))
-                .andExpect(status().isBadRequest());
+                .andExpect(status().isOk()).andExpect(jsonPath("$.content.length()").value(0));
         mvc.perform(get("/v1/precos").with(user(leitor)).param("size", "101"))
                 .andExpect(status().isBadRequest());
         mvc.perform(get("/v1/precos").with(user(leitor)).param("page", "-1"))

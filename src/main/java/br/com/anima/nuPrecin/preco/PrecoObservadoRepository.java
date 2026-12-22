@@ -31,7 +31,8 @@ public interface PrecoObservadoRepository extends Repository<PrecoObservado, Lon
             FROM precos_observados p
             JOIN produtos produto ON produto.id = p.id_produto AND produto.ativo = TRUE
             JOIN estabelecimentos loja ON loja.id = p.id_estabelecimento AND loja.ativo = TRUE
-            WHERE p.origem = 'MANUAL'
+            WHERE ((:modo IN ('MANUAL','REFERENCIA') AND p.origem='MANUAL')
+                 OR (:modo IN ('CUPOM','REFERENCIA') AND p.origem='CUPOM' AND p.unidade='UN'))
               AND p.observado_em >= :limite AND p.observado_em <= :agora
               AND p.id_produto = COALESCE(:idProduto, p.id_produto)
               AND p.id_estabelecimento = COALESCE(:idEstabelecimento, p.id_estabelecimento)
@@ -39,7 +40,9 @@ public interface PrecoObservadoRepository extends Repository<PrecoObservado, Lon
                   SELECT 1 FROM precos_observados outra
                   WHERE outra.id_produto = p.id_produto
                     AND outra.id_estabelecimento = p.id_estabelecimento
-                    AND outra.origem = 'MANUAL' AND outra.observado_em <= :agora
+                    AND ((:modo IN ('MANUAL','REFERENCIA') AND outra.origem='MANUAL')
+                         OR (:modo IN ('CUPOM','REFERENCIA') AND outra.origem='CUPOM' AND outra.unidade='UN'))
+                    AND outra.observado_em <= :agora
                     AND (outra.observado_em > p.observado_em
                         OR (outra.observado_em = p.observado_em AND outra.id > p.id))
               )
@@ -49,5 +52,5 @@ public interface PrecoObservadoRepository extends Repository<PrecoObservado, Lon
     @Query(value = "SELECT p.* " + FILTROS_ATUAIS + " ORDER BY p.observado_em DESC, p.id DESC",
             countQuery = "SELECT COUNT(*) " + FILTROS_ATUAIS, nativeQuery = true)
     Page<PrecoObservado> listarAtuais(Long idProduto, Long idEstabelecimento, Long idUsuario,
-                                     Instant limite, Instant agora, Pageable pageable);
+                                     String modo, Instant limite, Instant agora, Pageable pageable);
 }
